@@ -220,4 +220,37 @@ export const SPECIAL_SESSION_PAPERS = [
       { name: "Dr. Surender Reddy Salkuti", affiliation: "Woosong University, Daejeon, South Korea", email: "surender@wsu.ac.kr" },
     ],
   },
+  {
+    label: "Special Session 4",
+    title: "Integration of Renewable Energy & Electric Vehicle in Modern Power Systems",
+    pdf: "https://drive.google.com/file/d/1rHBC7OFhk7vHlKSl1sAy-7L66zkxwFro/view",
+    faculty: [
+      { name: "Dr. Monalisa Biswal", affiliation: "National Institute of Technology, Raipur", email: "mbiswal.ele@nitrr.ac.in" },
+      { name: "Dr. Papia Ray", affiliation: "National Institute of Technical Teachers Training & Research, Kolkata", email: "papiaray@nitttrkol.ac.in" },
+      { name: "Dr. Hasmat Mallick", affiliation: "Universiti Teknologi Malaysia (UTM), Malaysia", email: "hasmat@utm.my" },
+    ],
+  },
+  {
+    label: "Special Session 5",
+    title:
+      "Resilient and Intelligent Microgrids with Electric Vehicle Integration: Advanced Power System Protection, Control and Energy Management",
+    pdf: "https://drive.google.com/file/d/1P7aoCPzAPnGrGLWdrVFFRNl7ll765Jlh/view",
+    faculty: [
+      { name: "Dr. Munna Kumar", affiliation: "Adsul's Technical Campus, Ahilyanagar, Maharashtra", email: "meakmunna@gmail.com" },
+      { name: "Dr. Deepak Kumar Singh", affiliation: "Government Polytechnic, Aurangabad, Bihar", email: "dksingh1946@gmail.com" },
+      { name: "Dr. Salauddin Ansari", affiliation: "Government Polytechnic, Motihari, Bihar", email: "sallu.oist786@gmail.com" },
+      { name: "Dr. Deblina Maity", affiliation: "Datta Meghe College of Engineering", email: "deblina14@gmail.com" },
+    ],
+  },
+  {
+    label: "Special Session 6",
+    title: "Emerging Trends in Smart Grids, Renewable Energy and Power Quality Management",
+    pdf: "https://drive.google.com/file/d/10m15pAKKW21o8vfl-BDcYlNugAfdJGB8/view",
+    faculty: [
+      { name: "Dr. Ramjee Prasad Gupta", affiliation: "MIT Muzaffarpur, Bihar", email: "rpgupta@mitmuzaffarpur.org" },
+      { name: "Dr. Shagufta Khan", affiliation: "Nalanda College of Engineering, Bihar", email: "shagufta.khan.nce@gmail.com" },
+      { name: "Dr. Dhananjay Kumar", affiliation: "Government Engineering College, Siwan, Bihar", email: "dhananjaymanit23@gmail.com" },
+      { name: "Dr. Asma Aziz", affiliation: "Edith Cowan University", email: "asma.aziz@ecu.edu.au" },
+    ],
+  },
 ];

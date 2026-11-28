@@ -13,33 +13,45 @@ export const IMPORTANT_DATES = [
 export const TRACKS = [
   {
     id: "Track 01",
-    title: "Electrical Power, Renewable Energy and Smart Grids",
+    title:
+      "Electrical Power, Renewable Energy and Smart Grids",
+    topics: [],
   },
   {
     id: "Track 02",
-    title: "Electronics, Communication and Embedded Systems",
+    title:
+      "Electronics, Communication and Embedded Systems",
+    topics: [],
   },
   {
     id: "Track 03",
-    title: "Mechatronic, Robotics, IoT and Automation",
+    title:
+      "Mechatronic, Robotics, IoT and Automation",
+    topics: [],
   },
   {
     id: "Track 04",
     title:
       "Artificial Intelligence, Data Analytics, Cybersecurity and Intelligent Systems",
+    topics: [],
   },
   {
     id: "Track 05",
-    title: "Innovation, Entrepreneurship and Emerging Technologies",
+    title:
+      "Innovation, Entrepreneurship and Emerging Technologies",
+    topics: [],
   },
   {
     id: "Track 06",
-    title: "Healthcare, Bioengineering and Sustainable Agriculture",
+    title:
+      "Healthcare, Bioengineering and Sustainable Agriculture",
+    topics: [],
   },
   {
     id: "Track 07",
     title:
       "Finance, Business Intelligence, Education and Digital Transformation",
+    topics: [],
   },
 ];
 
@@ -251,6 +263,76 @@ export const SPECIAL_SESSION_PAPERS = [
       { name: "Dr. Shagufta Khan", affiliation: "Nalanda College of Engineering, Bihar", email: "shagufta.khan.nce@gmail.com" },
       { name: "Dr. Dhananjay Kumar", affiliation: "Government Engineering College, Siwan, Bihar", email: "dhananjaymanit23@gmail.com" },
       { name: "Dr. Asma Aziz", affiliation: "Edith Cowan University", email: "asma.aziz@ecu.edu.au" },
+    ],
+  },
+  {
+    label: "Special Session 7",
+    title:
+      "Artificial Intelligence and Emerging Technologies for Smart and Sustainable Engineering (AIET-SSE)",
+    pdf: "https://drive.google.com/file/d/1xVbtTJOwzPxPwDzZmjirKQe1zYsgIosD/view",
+    faculty: [
+      { name: "Dr. Shravan Kumar Yadav", affiliation: "SR University, Warangal", email: "callshravanjsr@gmail.com" },
+      { name: "Dr. Mantosh Kumar", affiliation: "Srinath University, Jamshedpur", email: "mantosh.nith@gmail.com" },
+      { name: "Dr. Anamika Yadav", affiliation: "NIT Raipur", email: "ayadav.ele@nitrr.ac.in" },
+      { name: "Dr. Nilesh V. Ingale", affiliation: "KCES's College of Engineering and Management, Jalgaon", email: "nileshvingale@gmail.com" },
+    ],
+  },
+  {
+    label: "Special Session 8",
+    title: "AI-Enabled Power System Stability and Renewable Energy Integration (AIPSSR)",
+    pdf: "https://drive.google.com/file/d/1SVxP1dP8cBEZOC5St9O89micoDfX_0iR/view",
+    faculty: [
+      { name: "Dr. Vijay Kumar", affiliation: "Dr. BR Ambedkar National Institute of Technology, Jalandhar", email: "vijayk@nitj.ac.in" },
+      { name: "Dr. Akshay Juneja", affiliation: "COER University, Roorkee", email: "akshay.cse@coeruniversity.ac.in" },
+      { name: "Dr. Deepak Painuli", affiliation: "COER University", email: "hod.cse@coeruniversity.ac.in" },
+      { name: "Dr. Divya Mishra", affiliation: "COER University", email: "divya19aug@gmail.com" },
+    ],
+  },
+  {
+    label: "Special Session 9",
+    title:
+      "Computational Intelligence, Advanced Modelling, Simulation and Control for Emerging Engineering Applications",
+    pdf: "https://drive.google.com/file/d/1yIdupdzRcpdm5ezkYylV36lQ9oTp6chL/view",
+    faculty: [
+      { name: "Dr. Priyajit Dash", affiliation: "Vignan's Institute of Information Technology (Autonomous), Visakhapatnam, India", email: "dash.priyajit@gmail.com" },
+      { name: "Dr. Sunil Sharma", affiliation: "Techno NJR Institute of Technology, Rajasthan, India", email: "drsharma.sunil13@gmail.com" },
+      { name: "Dr. Monalisha Mohanta", affiliation: "Vignan's Institute of Information Technology, Visakhapatnam, India", email: "monalisha.mohanta25@gmail.com" },
+      { name: "Dr. Rakesh Kumar Pattanaik", affiliation: "Vignan's Institute of Information Technology, Visakhapatnam, India", email: "rakeshpattanaik@gmail.com" },
+    ],
+  },
+  {
+    label: "Special Session 10",
+    title: "Sustainable Advancement in the Integration of Renewable Energy and EV Power Processing",
+    pdf: "https://drive.google.com/file/d/176UPORkmyawn00F3Y7zfxZa5TnioxYWg/view",
+    faculty: [
+      { name: "Dr. Md. Tausif Ahmad", affiliation: "Nalanda College of Engineering", email: "mtahmad16@gmail.com" },
+      { name: "Dr. Amrita Singh", affiliation: "Government Engineering College, Arwal, Bihar", email: "amritasingh.phdele20@pec.edu.in" },
+      { name: "Dr. Sandeep Biswal", affiliation: "O P Jindal University, Raigarh, Chhattisgarh", email: "sandeep.biswal@opju.ac.in" },
+      { name: "Dr. Md Tabrez", affiliation: "Motihari College of Engineering", email: "tabrez.1988@gov.in" },
+    ],
+  },
+  {
+    label: "Special Session 11",
+    title:
+      "Artificial Intelligence and Advanced Optimization for Reliable Power Systems and Smart Healthcare",
+    pdf: "https://drive.google.com/file/d/1I0MSmYvPa-gYOlts-VXo8w9hbBbxkze5/view",
+    faculty: [
+      { name: "Dr. Suman Ranjan", affiliation: "BIT Sindri, Dhanbad, India", email: "sumanranjan.ee@bitsindri.ac.in" },
+      { name: "Dr. Kumari Sarita", affiliation: "Government Engineering College, Aurangabad, India", email: "psarita678@gmail.com" },
+      { name: "Dr. Kumari Sarwagya", affiliation: "Government Engineering College, Arwal, India", email: "srwgsh@gmail.com" },
+      { name: "Dr. Biswaranjan Mishra", affiliation: "BIT Sindri, Dhanbad, India", email: "biswaranjan.ee@bitsindri.ac.in" },
+    ],
+  },
+  {
+    label: "Special Session 12",
+    title:
+      "AI-Enabled Multilevel Inverters and Grid-Forming Converters for Resilient, Inverter-Dominated Smart Grids and e-Mobility (AI-MLI-GFM)",
+    pdf: "https://drive.google.com/file/d/18Dr8U6p0Js0oJy0w-xr4OuIpcxgQpeP7/view",
+    faculty: [
+      { name: "Dr. Pooja Sharma", affiliation: "B.I.T. Sindri, Dhanbad, India", email: "poojasharma0303@gmail.com" },
+      { name: "Dr. Irfan Ahmed", affiliation: "NIT Durgapur, West Bengal, India", email: "airfan.ee@nitdgp.ac.in" },
+      { name: "Dr. Anuj Kumar Pandey", affiliation: "B.I.T. Sindri, Dhanbad, India", email: "akp.ee@bitsindri.ac.in" },
+      { name: "Dr. Devesh Shukla", affiliation: "NIT Calicut, Kerala, India", email: "deveshshukla@nitc.ac.in" },
     ],
   },
 ];

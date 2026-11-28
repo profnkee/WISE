@@ -1,8 +1,73 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import Container from "../components/Container";
 import SectionHeading from "../components/SectionHeading";
 import { TRACKS } from "../data/dates";
+
+function TrackItem({ track }) {
+  const [isOpen, setIsOpen] = useState(false);
+  const hasTopics = track.topics?.length > 0;
+
+  const heading = (
+    <span>
+      <span className="block font-display text-lg tracking-wide text-navy-950">
+        {track.id}
+      </span>
+      <span className="mt-1 block text-sm text-slate-500">
+        {track.title}
+      </span>
+    </span>
+  );
+
+  // Until a track has topics, render it as a plain card (no chevron, not clickable).
+  if (!hasTopics) {
+    return (
+      <div className="rounded-2xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+        {heading}
+      </div>
+    );
+  }
+
+  return (
+    <div className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <button
+        onClick={() => setIsOpen((o) => !o)}
+        aria-expanded={isOpen}
+        className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left"
+      >
+        {heading}
+        <svg
+          className={`h-5 w-5 shrink-0 text-navy-700 transition ${isOpen ? "rotate-180" : ""}`}
+          viewBox="0 0 20 20"
+          fill="currentColor"
+        >
+          <path
+            fillRule="evenodd"
+            d="M5.23 7.21a.75.75 0 011.06.02L10 11.148l3.71-3.918a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+            clipRule="evenodd"
+          />
+        </svg>
+      </button>
+
+      {isOpen && (
+        <div className="border-t border-slate-100 px-6 pb-6 pt-4">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-600">
+            Topics of Interest
+          </p>
+          <ul className="mt-3 space-y-2 text-sm text-slate-600">
+            {track.topics.map((topic) => (
+              <li key={topic} className="flex gap-3">
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-navy-700" />
+                <span>{topic}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default function CallForPapers() {
   return (
@@ -137,19 +202,9 @@ export default function CallForPapers() {
             areas of Electrical, Electronics, and Computer Science, including
             but not limited to the following tracks:
           </p>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2">
+          <div className="mt-8 grid items-start gap-5 md:grid-cols-2">
             {TRACKS.map((t) => (
-              <div
-                key={t.id}
-                className="rounded-2xl border border-slate-200 p-6 shadow-sm transition hover:shadow-md"
-              >
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600">
-                  {t.id}
-                </span>
-                <h3 className="mt-1 font-display text-lg tracking-wide text-navy-950">
-                  {t.title}
-                </h3>
-              </div>
+              <TrackItem key={t.id} track={t} />
             ))}
           </div>
         </div>

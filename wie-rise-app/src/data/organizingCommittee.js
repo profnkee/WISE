@@ -191,7 +191,7 @@ export const ORGANIZING_COMMITTEE = [
         photo: "/images/_DSC1301-removebg-preview.png",
       },
       {
-        name: "DDr. Shubhranshu Kumar Tiwary",
+        name: "Dr. Shubhranshu Kumar Tiwary",
         affiliation: "NIT Jamshedpur, India",
         photo: "/images/s tiwari.jpeg",
       },
@@ -305,6 +305,11 @@ export const ORGANIZING_COMMITTEE = [
   {
     role: "Technical Program Chair(s)",
     members: [
+      {
+        name: "Dr. Nishant Kumar",
+        affiliation: "B.K. Birla Institute of Engineering & Technology, Pilani",
+        photo: "/images/nishant.jpeg",
+      },
       {
         name: "Dr. M. Prakash",
         affiliation: "NIT Nagaland",

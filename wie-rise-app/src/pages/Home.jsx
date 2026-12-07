@@ -256,6 +256,9 @@ export default function Home() {
           <p className="mt-3 max-w-2xl text-lg text-slate-200/90 sm:text-xl">
             Revolutionizing Innovation in Smart Engineering
           </p>
+          <p className="mt-4 inline-flex rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-sm font-semibold tracking-wide text-white backdrop-blur-sm">
+            IEEE Conference Record Number #73027
+          </p>
 
           <div className="mt-6 flex flex-wrap items-center gap-3 text-slate-200">
             <svg

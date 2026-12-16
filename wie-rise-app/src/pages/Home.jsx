@@ -259,6 +259,15 @@ export default function Home() {
           <p className="mt-4 inline-flex rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-sm font-semibold tracking-wide text-white backdrop-blur-sm">
             IEEE Conference Record Number #73027
           </p>
+          <div className="mt-4">
+            <p className="inline-flex items-start gap-2.5 rounded-2xl border border-amber-300/50 bg-amber-400/15 px-4 py-2.5 text-sm font-semibold text-amber-100 backdrop-blur-sm sm:text-base">
+              <span className="mt-1.5 h-2 w-2 shrink-0 animate-pulse rounded-full bg-amber-300" />
+              <span>
+                Paper submission closed. Track 5 will remain open till 20th
+                December 2026.
+              </span>
+            </p>
+          </div>
 
           <div className="mt-6 flex flex-wrap items-center gap-3 text-slate-200">
             <svg
@@ -345,6 +354,10 @@ export default function Home() {
         <div className="animate-marquee whitespace-nowrap">
           {Array.from({ length: 4 }).map((_, i) => (
             <span key={i} className="mx-8 inline-flex items-center gap-8">
+              <span className="font-semibold text-amber-300">
+                Paper submission closed. Track 5 will remain open till 20th
+                December 2026.
+              </span>
               WIE-RISE will be organized at NIT Jamshedpur, Jharkhand, India,
               during April 01–03, 2027.
               <Link
